@@ -1,0 +1,8 @@
+/* Styles for H1 */
+h1 {
+    color: #D48392;
+    text-align: center;
+    font-size: 150px;
+    border: 5px solid #D48392;
+    border-radius: 20px;
+}
